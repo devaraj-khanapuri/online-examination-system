@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.lpeg" alt="Onlin Examination System Banner">
+</p>
 # Online Examination System
 
 A PHP and MySQL based web application for conducting online examinations, managing subjects and questions, and viewing student results.
