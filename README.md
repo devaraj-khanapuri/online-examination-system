@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpeg" alt="Onlin Examination System Banner">
+  <img src="./banner.jpg.jpeg" alt="Onlin Examination System Banner">
 </p>
 
 # Online Examination System
